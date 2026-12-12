@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>Subway Surfers 3D</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="game-container">
+  <canvas id="game" width="800" height="600"></canvas>
+
+  <div id="hud">
+    <div class="hud-item">
+      <span class="hud-label">Ball</span>
+      <span id="score">0</span>
+    </div>
+    <div class="hud-item">
+      <span class="hud-label">Tanga</span>
+      <span id="coins">0</span>
+    </div>
+    <div class="hud-item">
+      <span class="hud-label">Rekord</span>
+      <span id="highscore">0</span>
+    </div>
+  </div>
+
+  <div id="start-screen" class="overlay">
+    <h1>SUBWAY<br>SURFERS 3D</h1>
+    <p class="subtitle">To'siqlardan qoching va rekord o'rnating!</p>
+    <button id="start-btn">O'yinni boshlash</button>
+    <div class="controls-info">
+      <p><b>←</b> <b>→</b> yoki <b>A</b> <b>D</b> — yo'nalishni o'zgartirish</p>
+      <p><b>↑</b> / <b>W</b> / <b>Space</b> — sakrash</p>
+      <p><b>↓</b> / <b>S</b> — engashib o'tish (roll)</p>
+      <p class="touch-hint">Telefonda: <b>swipe</b> qiling</p>
+    </div>
+  </div>
+
+  <div id="gameover-screen" class="overlay hidden">
+    <h2>O'yin tugadi!</h2>
+    <div class="result">
+      <p>Ball: <span id="final-score">0</span></p>
+      <p>Tangalar: <span id="final-coins">0</span></p>
+      <p>Rekord: <span id="final-highscore">0</span></p>
+      <p id="new-record" class="hidden">🏆 Yangi rekord!</p>
+    </div>
+    <button id="restart-btn">Qaytadan boshlash</button>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
